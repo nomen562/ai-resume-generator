@@ -10,8 +10,7 @@ AI Resume Builder is a sophisticated web application that leverages artificial i
   - [Setup with Docker](#setup-with-docker)  
   - [Setup without Docker](#setup-without-docker)  
 - [Features](#features)  
-- [Contribution](#contribution-🤝)  
-- [Developers](#developers)  
+- [Contribution](#contribution)    
 
 ---
 
@@ -37,7 +36,7 @@ To run AI Resume Builder locally, follow these steps:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/sahidrajaansari/ai-resume-builder.git
+git clone https://github.com/nomen562/ai-resume-builder.git
 cd ai-resume-builder
 ```
 
@@ -160,7 +159,7 @@ Now, you can **choose** to set up the project **with or without Docker**.
 
 ---
 
-## Contribution 🤝
+## Contribution
 
 We welcome contributions! To contribute, follow these steps:
 
@@ -203,7 +202,7 @@ git push origin feature-name
 ### 7. Create a Pull Request (PR)
 
 - Go to the original repository:  
-  **https://github.com/sahidrajaansari/ai-resume-builder**
+  **https://github.com/nomen562/ai-resume-builder**
 - Click **"New Pull Request"** and select your branch.
 - Add a description and submit your PR.
 
@@ -213,9 +212,3 @@ The maintainers will review your PR. Once approved, it will be merged into the m
 
 ---
 
-## Developers 👨‍💻👩‍💻
-
-- [@Sahid Raja Ansari](https://www.linkedin.com/in/sahidrajaansari/)
-- [@Shaharyar Alam](https://www.linkedin.com/in/shaharyar-alam-305322208/)
-
----
